@@ -1,0 +1,149 @@
+---
+import Base from "../layouts/Base.astro";
+import Logo from "../components/Logo.astro";
+---
+<Base page="home">
+<header class="hero" id="inicio">
+  <div class="hero-inner">
+    <h1 class="visually-hidden">Café-Bar Sacacorchos</h1>
+    <div class="hero-logo"><Logo shape="#ffffff" /></div>
+    <div class="tag">Dale un gusto a tu paladar</div>
+    <div class="sub">Bar de barrio · San Sebastián de los Reyes · Madrid</div>
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-gold">Ver Menú</a>
+    </div>
+  </div>
+
+</header>
+
+<!-- ================= MENÚ ================= -->
+<section class="sec menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Nuestra cocina</div>
+      <h2>Nuestra Carta</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cards">
+      <div class="mcard reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v7a3 3 0 0 0 6 0V2"/><path d="M10 9v13"/><path d="M18 2c-1.5 0-3 1.5-3 4v6h3"/><path d="M18 12v10"/></svg></div>
+        <h3>Carta de Raciones</h3>
+        <p>Raciones, tapas y platos de cocina casera española y mediterránea.</p>
+        <div class="acts">
+          <a href="CARTA-SACACORCHOS-2026.pdf" target="_blank" rel="noopener" class="mini solid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg> Ver carta</a>
+          <a href="CARTA-SACACORCHOS-2026.pdf" download class="mini out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg> Descargar</a>
+        </div>
+      </div>
+      <div class="mcard reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg></div>
+        <h3>Carta de Desayunos</h3>
+        <p>Tostadas, pulguitas, bollería y el mejor café para empezar el día.</p>
+        <div class="acts">
+          <a href="DESAYUNOS-SACACORCHOS-2026.pdf" target="_blank" rel="noopener" class="mini solid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg> Ver carta</a>
+          <a href="DESAYUNOS-SACACORCHOS-2026.pdf" download class="mini out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg> Descargar</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="reveal" style="text-align:center;margin-top:40px">
+      <a href="/menus-navidad" class="btn btn-gold" style="background:linear-gradient(90deg,#c0392b,#e74c3c);color:#fff">🎄 Ver nuestros Menús de Navidad →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AMBIENTE ================= -->
+<section class="amb" id="ambiente">
+  <div class="amb-grid">
+    <div class="amb-photo reveal"></div>
+    <div class="amb-text reveal">
+      <div class="kicker">Bienvenido a casa</div>
+      <h2>Un bar de barrio,<br>de toda la vida</h2>
+      <p>Buena mesa, trato cercano y el ambiente de siempre. Un sitio para el café de la mañana, la caña con tapa de media tarde y la ración bien servida.</p>
+      <div class="amb-feats">
+        <span class="chip"><b>·</b> Fútbol LaLiga</span>
+        <span class="chip"><b>·</b> Terraza</span>
+        <span class="chip"><b>·</b> Wifi</span>
+        <span class="chip"><b>·</b> Cerveza de grifo</span>
+        <span class="chip"><b>·</b> Raciones</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INSTAGRAM ================= -->
+<section class="sec ig" id="instagram">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Lo que se cuece</div>
+      <h2>Síguenos en Instagram</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="ig-handle reveal">
+      <a href="https://www.instagram.com/sacacorchoscafebar/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg> @sacacorchoscafebar</a>
+    </div>
+    <!-- GRID DE INSTAGRAM (placeholder).
+         Para mostrar los posts reales, sustituye este bloque por el widget de embed
+         (p.ej. Elfsight, Behold.so o LightWidget) usando el token de la cuenta. -->
+<div class="reveal" style="margin:0 auto;max-width:900px">
+  <behold-widget feed-id="YvXr4m2s5GsoIUfjSpnR"></behold-widget>
+    <div class="ig-note reveal">
+      <a href="https://www.instagram.com/sacacorchoscafebar/" target="_blank" rel="noopener" class="ig-cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg> Ver perfil completo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section class="sec contact" id="contacto">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Te esperamos</div>
+      <h2>Contacta con nosotros</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="c-grid">
+      <div class="reveal">
+        <div class="c-block">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg></div>
+          <div>
+            <h4>Teléfono y reservas</h4>
+            <a href="tel:+34747005329">747 005 329</a>
+            <p class="small">Llamadas y WhatsApp · reserva tu mesa</p>
+          </div>
+        </div>
+        <div class="c-block">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <h4>Dónde estamos</h4>
+            <p>Calle del Pilar, 12<br>28701 San Sebastián de los Reyes · Madrid</p>
+            <a class="small" href="https://maps.app.goo.gl/EJgLv38ruTjb5mPTA" target="_blank" rel="noopener">Ver en Google Maps →</a>
+          </div>
+        </div>
+        <div class="c-cta">
+          <a href="tel:+34747005329" class="btn btn-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg> Llámanos</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="c-block">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+          <div style="width:100%">
+            <h4>Horario</h4>
+            <div class="hours-row"><span>Lunes a Viernes</span><span>8:00 – 23:00</span></div>
+            <div class="hours-row"><span>Sáb · Dom · Festivos</span><span>9:00 – 23:00</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+</Base>
+
+<script is:inline>
+  (() => {
+    if (window.__bhldScript) return; window.__bhldScript = true;
+    const s = document.createElement("script"); s.type = "module";
+    s.src = "https://w.behold.so/widget.js";
+    setTimeout(() => document.head.append(s), 0);
+  })();
+</script>

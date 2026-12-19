@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+const menus = [
+  { img: "/menu-navidad.jpg",  title: "Menú de Navidad",          desc: "Entrantes al centro · segundo a elegir · postre y café", price: "45€" },
+  { img: "/menu-familiar.jpg", title: "Menú Familiar",            desc: "Para compartir · un segundo a elegir · postre y café",  price: "35€" },
+  { img: "/menu-tapeo.jpg",    title: "Menú Navideño de Tapeo",   desc: "Entrantes variados · postre · bebida y café",           price: "25€" },
+];
+---
+<Base title="Menús de Navidad · Café-Bar Sacacorchos" description="Menús de Navidad del Café-Bar Sacacorchos: comidas y cenas de empresa, familia y amigos en San Sebastián de los Reyes." page="menus">
+  <main>
+    <section class="sec xmas">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="kicker">Estas fiestas</div>
+          <h2>Menús de Navidad</h2>
+          <div class="rule"></div>
+          <p class="xlead">Comidas y cenas de empresa, familia y amigos. Elige el menú que mejor encaje con tu celebración y reserva tu mesa — plazas limitadas.</p>
+        </div>
+        <div class="xmenus">
+          {menus.map((m) => (
+            <article class="xcard reveal">
+              <a class="xposter" href={m.img} target="_blank" rel="noopener">
+                <img src={m.img} alt={`${m.title} — ${m.price} por persona`} loading="lazy" />
+                <span class="xzoom">Ver completo</span>
+              </a>
+              <div class="xmeta">
+                <div><h3>{m.title}</h3><p>{m.desc}</p></div>
+                <span class="xprice">{m.price}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div class="xreserva reveal">
+          <p>Reservas por teléfono y WhatsApp · grupos a consultar</p>
+          <a href="tel:+34747005329" class="btn btn-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg> Reservar · 747 005 329</a>
+          <div><a href="/" class="xback">← Volver a la web</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>

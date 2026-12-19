@@ -1,0 +1,21 @@
+---
+import Logo from "./Logo.astro";
+const { page = "home" } = Astro.props;
+const b = page === "menus" ? "/" : "";
+const brand = page === "menus" ? "/" : "#inicio";
+---
+<nav id="nav">
+  <a href={brand} class="nav-brand" aria-label="Café-Bar Sacacorchos">
+    <Logo shape="#F5C518" />
+    <span class="nb-txt">Café-Bar <b>Sacacorchos</b></span>
+  </a>
+  <div class="nav-links" id="navlinks">
+    <a href={`${b}#inicio`} class="navlink">Inicio</a>
+    <a href={`${b}#menu`} class="navlink">Carta</a>
+    <a href="/menus-navidad" class="navlink" style="color:var(--gold)">Navidad</a>
+    <a href={`${b}#instagram`} class="navlink">Instagram</a>
+    <a href={`${b}#contacto`} class="navlink">Contacto</a>
+    <a href="tel:+34747005329" class="nav-cta">747 005 329</a>
+  </div>
+  <div class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></div>
+</nav>
