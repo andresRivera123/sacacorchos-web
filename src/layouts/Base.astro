@@ -11,6 +11,24 @@ const {
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <!-- Google Consent Mode v2 (por defecto DENEGADO hasta aceptar) + Google Tag Manager -->
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('cookie-consent') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+  </script>
+  <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-N5N9MJLP');</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
@@ -20,6 +38,8 @@ const {
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Kaushan+Script&display=swap" rel="stylesheet" />
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5N9MJLP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <Navbar page={page} />
   <slot />
   <Footer />
@@ -31,6 +51,56 @@ const {
     document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => { burger.classList.remove('open'); links.classList.remove('open'); }));
     const io = new IntersectionObserver((es) => { es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+
+  <!-- Banner de cookies (RGPD) -->
+  <div id="cookie-banner" class="cookie-banner" hidden>
+    <div class="cookie-inner">
+      <p class="cookie-text">
+        Usamos cookies propias y de Google Analytics para entender cómo se usa la web y mejorarla.
+        Puedes aceptarlas o rechazarlas. Más info en nuestra
+        <a href="/cookies">política de cookies</a>.
+      </p>
+      <div class="cookie-btns">
+        <button id="cookie-reject" class="cookie-btn cookie-reject" type="button">Rechazar</button>
+        <button id="cookie-accept" class="cookie-btn cookie-accept" type="button">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;
+      background:#0b0b0b;color:#fff;border:1px solid rgba(245,197,24,.55);
+      border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.5);
+      padding:18px 20px;max-width:720px;margin:0 auto;font-family:'Lato',sans-serif}
+    .cookie-inner{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    .cookie-text{margin:0;font-size:.92rem;line-height:1.45;flex:1 1 320px;color:#e9e9e9}
+    .cookie-text a{color:#F5C518;text-decoration:underline}
+    .cookie-btns{display:flex;gap:10px;flex:0 0 auto}
+    .cookie-btn{cursor:pointer;border-radius:999px;padding:10px 20px;font-weight:700;
+      font-family:'Oswald',sans-serif;letter-spacing:.3px;font-size:.9rem;border:1px solid transparent;transition:.2s}
+    .cookie-accept{background:#F5C518;color:#0b0b0b}
+    .cookie-accept:hover{filter:brightness(1.08);transform:translateY(-1px)}
+    .cookie-reject{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+    .cookie-reject:hover{border-color:#fff}
+    @media(max-width:520px){.cookie-btns{width:100%}.cookie-btn{flex:1}}
+  </style>
+
+  <script is:inline>
+    (function(){
+      function gtag(){ window.dataLayer = window.dataLayer || []; dataLayer.push(arguments); }
+      var banner = document.getElementById('cookie-banner');
+      var saved;
+      try { saved = localStorage.getItem('cookie-consent'); } catch(e){}
+      if (!saved) { banner.hidden = false; }
+      function choose(value){
+        try { localStorage.setItem('cookie-consent', value); } catch(e){}
+        gtag('consent', 'update', { analytics_storage: value === 'granted' ? 'granted' : 'denied' });
+        banner.hidden = true;
+      }
+      document.getElementById('cookie-accept').addEventListener('click', function(){ choose('granted'); });
+      document.getElementById('cookie-reject').addEventListener('click', function(){ choose('denied'); });
+    })();
   </script>
 </body>
 </html>
